@@ -2,7 +2,9 @@
 	<img src="logo.png" width="376" height="128" alt="Winlator Logo" />
 </p>
 
-# Winlator-RC
+# Winlator-VN
+
+# Winlator-VN will be rename to [WinLutus](https://github.com/aresgod70/WinLutus) this repo will not be updated anymore and all future updates will be in Winlutus.
 
 ## Use under your own risk, not warranty of use for this app. is completed open source, you can modify for your own need.
 
